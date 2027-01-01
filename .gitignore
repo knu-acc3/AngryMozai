@@ -1,0 +1,16 @@
+.venv/
+env.local
+.env
+.env.*
+env.*.local
+__pycache__/
+*.py[cod]
+logs/
+models/
+references/
+samples/
+runtime/
+training/data/
+training/.venv/
+*.tmp
+*.part

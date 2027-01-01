@@ -1,0 +1,11 @@
+# Windows x64, Python 3.11. Библиотеки CUDA ставятся сюда же, отдельная установка не нужна.
+onnxruntime-gpu[cuda,cudnn]==1.24.4
+numpy==2.4.6
+PySide6-Essentials==6.12.1
+psutil==7.2.2
+capture-system-or-process-audio==1.4.2
+python-osc==3.0.1
+# Синтез и проверка на записях.
+requests>=2.32,<3
+scipy==1.17.1
+soundfile==0.14.0

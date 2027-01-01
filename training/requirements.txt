@@ -1,0 +1,9 @@
+# Отдельное окружение для обучения. Самой программе это не нужно.
+# Сначала ставится torch с индекса PyTorch, порядок команд указан в README.
+gigaam @ https://github.com/salute-developers/GigaAM/archive/323ca6982c2238f9a7dd728e769dce09e1bcb908.zip
+onnxconverter-common
+psutil
+pyarrow
+requests
+scipy
+soundfile

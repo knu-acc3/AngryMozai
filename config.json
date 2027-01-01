@@ -1,0 +1,12 @@
+{
+  "chatbox": true,
+  "source": "others",
+  "microphone": "",
+  "voices": 2,
+  "update_s": 0.4,
+  "style": "graph",
+  "hold_s": 4.0,
+  "certainty": 0.7,
+  "device": "gpu",
+  "osc_port": 9000
+}
