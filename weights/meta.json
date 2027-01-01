@@ -1,0 +1,34 @@
+{
+ "base": "GigaAM v4_ssl",
+ "labels": [
+  "neutral",
+  "angry",
+  "positive",
+  "enthusiasm",
+  "sad",
+  "fear",
+  "surprise",
+  "disgust",
+  "amused",
+  "tired"
+ ],
+ "temperature": 1.15,
+ "recall": {
+  "voices": 0.787,
+  "voices помехи": 0.758,
+  "dusha_check": 0.778,
+  "dusha_check помехи": 0.742,
+  "repv": 0.53,
+  "repv помехи": 0.478,
+  "resd": 0.519,
+  "resd помехи": 0.49,
+  "dialogs": 0.371,
+  "dialogs помехи": 0.37,
+  "talk": 0.595,
+  "talk помехи": 0.546,
+  "berst": 0.363,
+  "berst помехи": 0.323,
+  "emilia": 0.468,
+  "emilia помехи": 0.429
+ }
+}
